@@ -71,4 +71,5 @@ UCI Machine Learning Repository, E. coli dataset: https://archive.ics.uci.edu/da
 
 ## License
 
-MIT License (see `LICENSE`).
+MIT License (see `2026
+Eslam E. M. Attia`).
